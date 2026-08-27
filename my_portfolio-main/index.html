@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Varun Vikram Yadav | Flutter Developer</title>
+
+<!-- Google Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<!-- Devicon -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+<!-- CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="splash-screen">
+    <div class="terminal-box">
+        <div class="terminal-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="title">sys_boot@core:~</span>
+        </div>
+        <div class="terminal-body">
+            <p id="command-text">> Initializing core matrix...</p>
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+            <div class="stats-row">
+                <span id="percentage">0%</span>
+                <span id="status-text">CONNECTING...</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- =========================
+DYNAMIC THEME SCRIPT
+========================= -->
+<script>
+    var themes = ['theme-green', 'theme-blue', 'theme-purple', 'theme-orange'];
+    var randomTheme = themes[Math.floor(Math.random() * themes.length)];
+    document.body.className = randomTheme;
+</script>
+
+<!-- =========================
+NAVBAR
+========================= -->
+<header>
+<nav class="navbar">
+<a href="#home" class="logo">
+<img src="assets/logo.png" alt="Portfolio Logo">
+</a>
+<ul class="nav-links">
+<li><a href="#home" class="active">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#certificate">Certificates</a></li>
+<!-- <li><a href="#entrepreneurship"> Entrepreneurship </a></li> -->
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<div class="menu">
+<i class="fa-solid fa-bars"></i>
+</div>
+</nav>
+</header>
+
+<!-- =========================
+HERO SECTION
+========================= -->
+<section class="hero" id="home">
+<div class="hero-container hidden">
+<div class="hero-content">
+<div class="welcome">
+<span></span>Available for App Development
+</div>
+
+<h1 class="typing-name"></h1>
+<h2 class="role-text"></h2>
+
+<p class="hero-description">
+Building modern cross-platform mobile applications with Android Flutter & Dart. Passionate about UI design, problem solving and creating impactful solutions.
+</p>
+
+<div class="hero-buttons">
+<a href="#projects" class="btn primary">View Projects</a>
+<a href="#contact" class="btn secondary">Contact Me</a>
+<a href="assets/Varun_Yadav_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn download-cv-btn"><i class="fa-solid fa-download"></i> Download CV</a>
+</div>
+
+<div class="social-mini">
+<a href="https://github.com/varunyadav2001" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+<a href="https://www.linkedin.com/in/varun-yadav006" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+<a href="https://linktr.ee/varunyadav06" target="_blank" rel="noopener noreferrer" class="social-linktree"><img src="assets/linktree.png" alt="Linktree"></a>
+</div>
+</div>
+
+<div class="hero-image">
+<div class="glow-ring"></div>
+<div class="profile-card">
+<img src="assets/file_00000000061082118e0db0a2eccd0358.png" alt="Varun Vikram Yadav">
+</div>
+</div>
+</div>
+</section>
+
+<!-- =========================
+ABOUT SECTION
+========================= -->
+<section id="about">
+<div class="section-title hidden">
+<h2>About Me</h2>
+</div>
+<div class="glass-box hidden delay-1">
+<p>
+I am Varun Vikram Yadav, a Master's student and Android Flutter Developer passionate about building high-quality, scalable, and user-centric mobile applications. I specialize in Flutter, Dart, API integration, and modern UI development. I enjoy solving complex problems, exploring new technologies, and transforming innovative ideas into efficient digital solutions. My goal is to create efficient, beautiful and user-friendly applications that solve real-world problems.
+</p>
+</div>
+</section>
+
+<!-- =========================
+EDUCATION SECTION
+========================= -->
+<section id="education">
+<div class="section-title hidden">
+<h2>Education</h2>
+</div>
+<div class="timeline">
+<div class="timeline-item hidden">
+<div class="timeline-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+<div class="timeline-content">
+<h3>Master of computer Applications(MCA)</h3>
+<h4>D. Y. Patil Agriculture & Technical University, Talsande, Kolhapur</h4>
+<p>2026 - Present<br>Currently studying master of computer applications. Focused on Software Development and Mobile Application Development.</p>
+</div>
+</div>
+<div class="timeline-item hidden delay-1">
+<div class="timeline-icon"><i class="fa-solid fa-school"></i></div>
+<div class="timeline-content">
+<h3>Bachelor of computer Applications(BCA)</h3>
+<h4>Bharati Vidyapeeth University sangli</h4>
+<p>Passing Year : 2025<br>CGPA: 8.5 (First Class with Distinction) Core focus on Application Development, Database Design, and Modern Web Frameworks</p>
+</div>
+</div>
+<div class="timeline-item hidden delay-2">
+<div class="timeline-icon"><i class="fa-solid fa-book"></i></div>
+<div class="timeline-content">
+<h3>Higher Secondary Certificate (HSC) </h3>
+<h4>Swami Ramanand Bharati Vidya Mandir & junior college, Tasgaon</h4>
+<p>Passing Year : 2022<br>Percentage: [75]% .Vocational education with hands-on technical skills and applied practical training.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- =========================
+TECHNICAL SKILLS
+========================= -->
+<section id="skills">
+<div class="section-title hidden">
+<h2>Technical Skills</h2>
+</div>
+<div class="skills-logo-container">
+<div class="skill-item hidden"><i class="devicon-flutter-plain colored"></i><p>Flutter</p></div>
+<div class="skill-item hidden delay-1"><i class="devicon-dart-plain colored"></i><p>Dart</p></div>
+<div class="skill-item hidden delay-2"><i class="devicon-c-plain colored"></i><p>C</p></div>
+<div class="skill-item hidden delay-3"><i class="devicon-cplusplus-plain colored"></i><p>C++</p></div>
+<div class="skill-item hidden"><i class="devicon-java-plain colored"></i><p>Java</p></div>
+<div class="skill-item hidden delay-1"><i class="devicon-python-plain colored"></i><p>Python</p></div>
+<div class="skill-item hidden delay-2"><i class="fa-brands fa-android"></i><p>Android</p></div>
+<div class="skill-item hidden delay-3"><i class="fa-solid fa-database"></i><p>DSA</p></div>
+<div class="skill-item hidden"><i class="devicon-firebase-plain colored"></i><p>Firebase</p></div>
+<div class="skill-item hidden delay-1"><i class="devicon-git-plain colored"></i><p>Git</p></div>
+<div class="skill-item hidden delay-2"><i class="devicon-github-original colored"></i><p>GitHub</p></div>
+<div class="skill-item hidden"><i class="fa-solid fa-cloud-arrow-up"></i><p>REST API</p></div>
+<!-- <div class="skill-item hidden delay-1"><i class="fa-solid fa-layer-group"></i><p>Provider</p></div> -->
+<!-- <div class="skill-item hidden delay-2"><i class="fa-solid fa-bolt"></i><p>GetX</p></div> -->
+</div>
+</section>
+
+<!-- =========================
+SOFT SKILLS
+========================= -->
+<section id="soft-skills">
+<div class="section-title hidden">
+<h2>Soft Skills</h2>
+</div>
+<div class="soft-skills-container">
+<div class="soft-skill-item hidden"><i class="fa-solid fa-users"></i><h3>Leadership</h3><p>Ability to lead teams, organize activities and manage responsibilities effectively.</p></div>
+<div class="soft-skill-item hidden delay-1"><i class="fa-solid fa-lightbulb"></i><h3>Problem Solving</h3><p>Strong analytical thinking and ability to find efficient solutions for challenges.</p></div>
+<div class="soft-skill-item hidden delay-2"><i class="fa-solid fa-comments"></i><h3>Communication</h3><p>Clear communication skills with the ability to share knowledge effectively.</p></div>
+<div class="soft-skill-item hidden"><i class="fa-solid fa-people-group"></i><h3>Teamwork</h3><p>Comfortable collaborating with teams and working towards common goals.</p></div>
+<div class="soft-skill-item hidden delay-1"><i class="fa-solid fa-clock"></i><h3>Time Management</h3><p>Managing tasks efficiently with proper planning and maintaining deadlines.</p></div>
+<div class="soft-skill-item hidden delay-2"><i class="fa-solid fa-arrows-rotate"></i><h3>Adaptability</h3><p>Quickly learning new technologies and adapting to new environments.</p></div>
+</div>
+</section>
+
+<!-- =========================
+EXPERIENCE SECTION
+========================= -->
+<section id="experience">
+<div class="section-title hidden">
+<h2>Experience</h2>
+</div>
+<div class="experience-container">
+<div class="experience-box hidden">
+<div class="exp-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+<h3>App Development Intern</h3>
+<h4>Infoyashonand Technology PVT.LTD</h4>
+<p>Worked as an App Development Intern at Infoyashonand Technology PVT.LTD. Developed Android Flutter applications and gained practical experience with Flutter, Dart, UI Design, API integration and mobile application development.</p>
+<div class="exp-tags">
+<span>Flutter</span><span>Dart</span><span>Firebase</span><span>API Integration</span><span>Android</span>
+</div>
+<!-- </div>
+<div class="experience-box hidden delay-1">
+<div class="exp-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+<h3>Teaching Experience</h3>
+<h4>ICT & Higher Math Instructor</h4>
+<p>Teaching HSC level students for 3 years in Higher Mathematics and ICT.<br><br>Also teaching Class 1-7 students all subjects for 6 years.</p>
+<div class="exp-tags">
+<span>Higher Math</span><span>ICT</span><span>Teaching</span>
+</div>
+</div>
+<div class="experience-box hidden delay-2">
+<div class="exp-icon"><i class="fa-solid fa-users"></i></div>
+<h3>Leadership</h3>
+<h4>Kalatia Anti-Discrimination Students and People</h4>
+<p>Leadership experience in teamwork, community activities and organizing programs.</p>
+<div class="exp-tags">
+<span>Leadership</span><span>Team Management</span>
+<a href="https://www.facebook.com/profile.php?id=61564357096441" target="_blank">Facebook Page</a>
+</div>
+</div> -->
+</div>
+</section>
+
+
+
+
+<!-- =========================
+CERTIFICATES SECTION
+========================= -->
+<section id="certificate">
+<div class="section-title hidden">
+<h2>Certificates</h2>
+</div>
+<div class="certificate-container">
+<div class="certificate-card hidden delay-2"><div class="certificate-logo"><i class="fa-solid fa-language"></i></div><h3>Python Programming</h3><p>Python Communication Certificate IBM</p><a href=" https://drive.google.com/file/d/15vLJ-4PE4H8tSXQxUYW7xS7itva1NMcw/view?usp=drivesdk" target="_blank">View Certificate</a></div>
+<div class="certificate-card hidden"><div class="certificate-logo"><i class="fa-solid fa-robot"></i></div><h3>AWS</h3><p>Cloud Computing & Architecture Fundamentals Certification IBM</p><a href="https://drive.google.com/file/d/1_dLv6Xm0jnZc3PDNV6af2C-j1C8GfwwW/view?usp=drivesdk" target="_blank">View Certificate</a></div>
+<div class="certificate-card hidden delay-1"><div class="certificate-logo"><i class="fa-solid fa-brain"></i></div><h3>Getting deta</h3><p>Data Sourcing, Extraction & Pipeline Fundamentals IBM</p><a href="https://drive.google.com/file/d/1Rnck488S-2FMT_DLRba9USSIidq6z9Cv/view?usp=drivesdk" target="_blank">View Certificate</a></div>
+<div class="certificate-card hidden delay-1"><div class="certificate-logo"><i class="fa-solid fa-shield-halved"></i></div><h3>Cyber Security</h3><p>Cyber Security Training Certificate CISCO</p><a href="https://drive.google.com/file/d/1Prs7y6oE9lJBD6T5I-Lh4wxARR93VdKl/view?usp=drivesdk" target="_blank">View Certificate</a></div>
+<div class="certificate-card hidden delay-2"><div class="certificate-logo"><i class="fa-solid fa-code"></i></div><h3>data analytics</h3><p>Data Analysis, Visualization & Statistical Modeling Certification</p><a href="https://drive.google.com/file/d/1rsQ9s03hezy7IK-RJhYi4BfLT6kL9xCu/view?usp=drivesdk" target="_blank">View Certificate</a></div>
+<div class="certificate-card hidden"><div class="certificate-logo"><i class="fa-solid fa-laptop-code"></i></div><h3>information technology Internship</h3><p>App Development Internship Offer Letter</p><a href="assets/CodeAlpha_Offer_Letter.pdf" target="_blank">View Certificate</a></div>
+<!-- <div class="certificate-card hidden delay-1"><div class="certificate-logo"><i class="fa-solid fa-shield-halved"></i></div><h3>Cyber Security</h3><p>Cyber Security Training Certificate CISCO</p><a href="https://drive.google.com/file/d/1Prs7y6oE9lJBD6T5I-Lh4wxARR93VdKl/view?usp=drivesdk" target="_blank">View Certificate</a></div> -->
+<!-- <div class="certificate-card hidden delay-2"><div class="certificate-logo"><i class="fa-solid fa-language"></i></div><h3>Python Programming</h3><p>Python Communication Certificate IBM</p><a href=" https://drive.google.com/file/d/15vLJ-4PE4H8tSXQxUYW7xS7itva1NMcw/view?usp=drivesdk" target="_blank">View Certificate</a></div> -->
+</div>
+</section>
+
+<!-- =========================
+     ENTREPRENEURSHIP SECTION
+========================= -->
+
+
+<!-- =========================
+PROJECTS SECTION
+========================= -->
+<section id="projects">
+
+<div class="section-title hidden">
+<h2>Projects</h2>
+</div>
+
+<div class="projects-container">
+
+    <!-- Flashcard Quiz
+<div class="project-card hidden delay-1">
+
+<div class="project-image">
+<img src="assets/projects/flashcard.webp" alt="Flashcard Quiz App">
+</div>
+
+<div class="project-info">
+
+<h3>SmartBlood – Blood Donation & Emergency Management</h3>
+
+<p>
+ A modern Android-based blood donation and emergency management
+platform connecting donors, hospitals and blood banks through
+one unified digital ecosystem.
+</p>
+
+<div class="tech-stack">
+<span>android</span>
+<span>java</span>
+<span>xml</span>
+<span>firebase</span>
+</div>
+
+<div class="project-buttons">
+
+<a href="https://github.com/varunyadav2001/Blood_bank/releases/latest/download/app-debug.apk">
+    <i class="fa-solid fa-download"></i> Download APK
+</a>
+
+<a href="https://varunyadav2001.github.io/Blood_bank/" target="_blank">
+<i class="fa-solid fa-video"></i> Demo Video
+</a>
+
+<a href="https://github.com/varunyadav2001/Blood_bank" target="_blank">
+<i class="fa-brands fa-github"></i> Source Code
+</a>
+
+</div>
+
+</div>
+</div> -->
+
+<!-- Flashcard Quiz -->
+<div class="project-card hidden delay-1">
+
+<div class="project-image">
+<img src="assets/projects/ChatGPT%20Image%20Aug%2027,%202026,%2004_11_04%20PM.png" alt="SmartBlood blood donation and emergency management app">
+</div>
+
+<div class="project-info">
+
+<h3>SmartBlood – Blood Donation & Emergency Management</h3>
+
+<p>
+ A modern Android-based blood donation and emergency management
+platform connecting donors, hospitals and blood banks through
+one unified digital ecosystem.
+</p>
+
+<div class="tech-stack">
+<span>android</span>
+<span>java</span>
+<span>xml</span>
+<span>firebase</span>
+</div>
+
+<div class="project-buttons">
+
+<a href="https://github.com/varunyadav2001/Blood_bank/releases/latest/download/app-debug.apk">
+    <i class="fa-solid fa-download"></i> Download APK
+</a>
+
+<a href="https://varunyadav2001.github.io/Blood_bank/" target="_blank">
+<i class="fa-solid fa-video"></i> Demo Video
+</a>
+
+<a href="https://github.com/varunyadav2001/Blood_bank" target="_blank">
+<i class="fa-brands fa-github"></i> Source Code
+</a>
+
+</div>
+
+</div>
+</div>
+
+
+<div class="project-card hidden delay-1">
+
+<div class="project-image">
+<img src="assets/projects/facetrack-banner.png" alt="FaceTrack-Biometric-Attendance App" style="object-fit: cover; object-position: center; display: block; background: #0d0d0d;">
+</div>
+
+<div class="project-info">
+
+<h3>FaceTrack-Biometric-Attendance App</h3>
+
+<p>
+AI-powered biometric attendance system built with Java & Firebase featuring real-time face verification, 200m GPS geofencing, and dynamic QR sessions.
+</p>
+
+<div class="tech-stack">
+<span>java</span>
+<span>xml</span>
+<span>firebase</span>
+<span>CRUD</span>
+</div>
+
+<div class="project-buttons">
+
+
+
+<a href="https://varunyadav2001.github.io/FaceTrack-Biometric-Attendance/" target="_blank">
+<i class="fa-solid fa-download"></i> Download APK
+</a>
+
+<a href="https://github.com/varunyadav2001/FaceTrack-Biometric-Attendance" target="_blank">
+<i class="fa-brands fa-github"></i> Source Code
+</a>
+
+<a href="https://varunyadav2001.github.io/FaceTrack-Biometric-Attendance/" target="_blank">
+<i class="fa-solid fa-globe"></i> Live Demo
+</a>
+
+</div>
+
+</div>
+</div>
+
+
+
+
+<!-- Trendify E-Commerce App -->
+<div class="project-card hidden">
+
+<div class="project-image">
+<img src="assets/projects/codinsta-dsa.png" alt="CodInsta - DSA Learning Platform">
+</div>
+
+<div class="project-info">
+
+<h3>CodInsta - DSA Learning Platform</h3>
+
+<p>
+An interactive learning platform for mastering Data Structures and Algorithms, 
+      featuring topic-wise study guides, curated coding challenges, and optimized solutions.
+    
+</p>
+
+<div class="tech-stack">
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>Algorithm</span>
+</div>
+
+
+
+<div class="project-buttons">
+
+<a href="https://codinsta02.netlify.app" target="_blank">
+<i class="fa-solid fa-globe"></i> Live Demo
+</a>
+
+<a href="https://github.com/varunyadav2001/codinsta" target="_blank">
+<i class="fa-brands fa-github"></i> Source Code
+</a>
+
+<!-- <a href="https://github.com/varunyadav2001/codinsta/releases/tag/v1.0.0" target="_blank">
+<i class="fa-solid fa-download"></i> Download APK
+</a> -->
+
+</div>
+
+</div>
+</div>
+
+
+<!-- Task Manager -->
+<div class="project-card hidden delay-1">
+
+<div class="project-image">
+<img src="assets/projects/ClothHub_Portfolio_Banner.svg" alt="ClothFlow – Smart Garment & Inventory App">
+</div>
+
+<div class="project-info">
+
+<h3>ClothFlow – Smart Garment & Inventory </h3>
+
+<p>
+Modern apparel store management app built with Flutter & Dart for seamless stock tracking, billing, and customer orders.
+</p>
+
+<div class="tech-stack">
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+</div>
+
+<div class="project-buttons">
+<!-- 
+<a href="clothmanagement.netlify.app" target="_blank">
+<i class="fa-solid fa-video"></i> Demo Video
+</a> -->
+
+<a href="https://clothmanagement.netlify.app" target="_blank">
+<i class="fa-solid fa-globe"></i> Live Demo
+</a>
+
+<a href="https://github.com/varunyadav2001/Cloth-center-management-system" target="_blank">
+<i class="fa-brands fa-github"></i> Source Code
+</a>
+
+</div>
+
+</div>
+</div>
+
+<!-- Contact Management App -->
+<!-- <div class="project-card hidden delay-1">
+
+<div class="project-image">
+<img src="assets/projects/facetrack-banner.png" alt="FaceTrack-Biometric-Attendance App" style="object-fit: cover; object-position: center; display: block; background: #0d0d0d;">
+</div>
+
+<div class="project-info">
+
+<h3>FaceTrack-Biometric-Attendance App</h3>
+
+<p>
+AI-powered biometric attendance system built with Java & Firebase featuring real-time face verification, 200m GPS geofencing, and dynamic QR sessions.
+</p>
+
+<div class="tech-stack">
+<span>java</span>
+<span>xml</span>
+<span>firebase</span>
+<span>CRUD</span>
+</div>
+
+<div class="project-buttons">
+
+
+
+<a href="https://varunyadav2001.github.io/FaceTrack-Biometric-Attendance/" target="_blank">
+<i class="fa-solid fa-download"></i> Download APK
+</a>
+
+<a href="https://github.com/varunyadav2001/FaceTrack-Biometric-Attendance" target="_blank">
+<i class="fa-brands fa-github"></i> Source Code
+</a>
+
+<a href="https://varunyadav2001.github.io/FaceTrack-Biometric-Attendance/" target="_blank">
+<i class="fa-solid fa-globe"></i> Live Demo
+</a>
+
+</div>
+
+</div>
+</div> -->
+
+
+<!-- BMI Calculator -->
+<!-- <div class="project-card hidden delay-1">
+
+<div class="project-image">
+<img src="assets/projects/bmi.webp" alt="BMI Calculator">
+</div>
+
+<div class="project-info">
+
+<h3>BMI Calculator</h3>
+
+<p>
+Flutter based BMI calculator application with clean
+and user-friendly interface.
+</p>
+
+<div class="tech-stack">
+<span>Flutter</span>
+<span>Java</span>
+<span>UI Design</span>
+</div>
+
+<div class="project-buttons">
+
+<a href="https://www.linkedin.com/posts/amir-hossain-limon-7a1a01357_mobileappdevelopment-androiddev-bmiapp-ugcPost-7410379352779026432-8GHp/" target="_blank">
+<i class="fa-solid fa-video"></i> Demo Video
+</a>
+
+<a href="https://github.com/Amirhossainlimon/BMI_Checker_APP" target="_blank">
+<i class="fa-brands fa-github"></i> Source Code
+</a>
+
+</div>
+
+</div>
+</div>
+
+
+<div class="project-card hidden delay-2">
+
+<div class="project-image">
+<img src="assets/projects/weather.webp" alt="Weather App">
+</div>
+
+<div class="project-info">
+
+<h3>Weather App</h3>
+
+<p>
+Weather application using API integration to show
+real-time weather information.
+</p>
+
+<div class="tech-stack">
+<span>Flutter</span>
+<span>API</span>
+<span>Dart</span>
+</div>
+
+<div class="project-buttons">
+
+<a href="https://www.linkedin.com/posts/amir-hossain-limon-7a1a01357_weatherpro-flutterdev-dart-ugcPost-7412165379243859968-ZVeT/" target="_blank">
+<i class="fa-solid fa-video"></i> Demo Video
+</a>
+
+<a href="https://github.com/Amirhossainlimon/Simple_weather_app" target="_blank">
+<i class="fa-brands fa-github"></i> Source Code
+</a>
+
+</div>
+
+</div>
+</div> -->
+
+
+
+
+<!-- Quote Vault -->
+<!-- <div class="project-card hidden">
+
+<div class="project-image">
+<img src="assets/projects/quote.webp" alt="Quote Vault">
+</div>
+
+<div class="project-info">
+
+<h3>Quote Vault</h3>
+
+<p>
+Motivational quote application built with Flutter
+and local storage.
+</p>
+
+<div class="tech-stack">
+<span>Flutter</span>
+<span>Provider</span>
+<span>Local Storage</span>
+</div>
+
+<div class="project-buttons">
+
+<a href="https://www.linkedin.com/posts/amir-hossain-limon-7a1a01357_flutter-dart-mobileappdevelopment-ugcPost-7482514905854590976-ZETM/" target="_blank">
+<i class="fa-solid fa-video"></i> Demo Video
+</a>
+
+<a href="https://github.com/Amirhossainlimon/CodeAlpha_Quote_Vault_APP" target="_blank">
+<i class="fa-brands fa-github"></i> Source Code
+</a>
+
+</div>
+
+</div>
+</div>
+ -->
+
+
+
+<!-- Flashcard Quiz
+<div class="project-card hidden delay-1">
+
+<div class="project-image">
+<img src="assets/projects/flashcard.webp" alt="Flashcard Quiz App">
+</div>
+
+<div class="project-info">
+
+<h3>SmartBlood – Blood Donation & Emergency Management</h3>
+
+<p>
+ A modern Android-based blood donation and emergency management
+platform connecting donors, hospitals and blood banks through
+one unified digital ecosystem.
+</p>
+
+<div class="tech-stack">
+<span>android</span>
+<span>java</span>
+<span>xml</span>
+<span>firebase</span>
+</div>
+
+<div class="project-buttons">
+
+<a href="https://github.com/varunyadav2001/Blood_bank/releases/latest/download/app-debug.apk">
+    <i class="fa-solid fa-download"></i> Download APK
+</a>
+
+<a href="https://varunyadav2001.github.io/Blood_bank/" target="_blank">
+<i class="fa-solid fa-video"></i> Demo Video
+</a>
+
+<a href="https://github.com/varunyadav2001/Blood_bank" target="_blank">
+<i class="fa-brands fa-github"></i> Source Code
+</a>
+
+</div>
+
+</div>
+</div> -->
+
+
+
+
+<!-- Scientific Calculator -->
+<div class="project-card hidden delay-2">
+
+<div class="project-image">
+<img src="assets/projects/calculator.avif" alt="Scientific Calculator">
+</div>
+
+<div class="project-info">
+
+<h3>Scientific Calculator</h3>
+
+<p>
+Modern calculator application with advanced
+mathematical operations.
+</p>
+
+<div class="tech-stack">
+<span>html</span>
+<span>CSS</span>
+<span>JavaScript</span>
+</div>
+
+<div class="project-buttons">
+
+<!-- <a href="https://www.linkedin.com/posts/amir-hossain-limon-7a1a01357_flutter-dart-mobiledevelopment-ugcPost-7412480332966424578-tvpL/" target="_blank">
+<i class="fa-solid fa-video"></i> Demo Video
+</a> -->
+
+<a href="https://github.com/varunyadav2001/calclator" target="_blank">
+<i class="fa-brands fa-github"></i> Source Code
+</a>
+
+</div>
+
+</div>
+</div>
+
+
+</div>
+</section>
+
+<section id="github">
+<div class="section-title hidden">
+<h2>GitHub Activity</h2>
+</div>
+
+<div class="github-card hidden">
+
+<i class="fa-brands fa-github"></i>
+
+
+<p>
+Building Flutter projects, improving coding skills and learning new technologies continuously.
+</p>
+
+<div class="github-graph">
+
+<img src="https://ghchart.rshah.org/6d5dfc/varunyadav2001" 
+alt="GitHub Contribution Graph">
+
+</div>
+
+<a href="https://github.com/varunyadav2001" 
+target="_blank" 
+class="github-btn">
+
+View GitHub Profile
+
+</a>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+CONTACT SECTION
+========================= -->
+<section id="contact">
+    <div class="section-title hidden">
+        <h2>Contact</h2>
+    </div>
+
+    <div class="contact-wrapper">
+
+        <!-- LEFT SIDE: CONTACT CARDS -->
+        <div class="contact-container">
+
+            <div class="contact-box hidden">
+                <a href="mailto:varunyadav.tech@gmail.com">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <div>
+                        <h3>Email</h3>
+                        <p>varunyadav.tech@gmail.com</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="contact-box hidden delay-1">
+                <div class="icon-box">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div>
+                    <h3>Phone</h3>
+                    <p>+8483912001</p>
+                </div>
+            </div>
+
+            <div class="contact-box hidden delay-2">
+                <a href="https://wa.me/8483912001" target="_blank">
+                    <div class="icon-box">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <div>
+                        <h3>WhatsApp</h3>
+                        <p>Chat Now</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="contact-box hidden">
+                <a href="https://www.linkedin.com/in/varun-yadav006" target="_blank">
+                    <div class="icon-box">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </div>
+                    <div>
+                        <h3>LinkedIn</h3>
+                        <p>Connect</p>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE: LET'S TALK FORM -->
+        <div class="contact-form hidden">
+            <h2>Let's Talk 🚀</h2>
+            <p>
+                Have a project idea or want to work together? 
+                Send me a message.
+            </p>
+
+            <form action="https://formspree.io/f/mbgrglkq" method="POST">
+                <input 
+                    type="text" 
+                    name="name" 
+                    placeholder="Your Name" 
+                    required>
+
+                <input 
+                    type="email" 
+                    name="email" 
+                    placeholder="Your Email" 
+                    required>
+
+                <textarea 
+                    name="message" 
+                    placeholder="Your Message" 
+                    rows="5" 
+                    required></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+    <!-- =========================
+FOOTER
+========================= -->
+
+<footer>
+
+    <p>
+        © <span>2026</span> Varun Vikram Yadav. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+
+<!-- Cursor -->
+
+<div class="cursor-dot"></div>
+
+<div class="cursor-outline"></div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+<section id="entrepreneurship" class="entrepreneurship-section">
+
+  <div class="section-title hidden">
+    <h2>Entrepreneurship</h2>
+  </div>
+
+
+  <div class="entrepreneur-card hidden">
+
+
+    <!-- Image Wrapper -->
+    <div class="entrepreneur-image">
+
+      <img src="assets/nel.jpg" 
+           alt="NEL HUB Clothing Brand"
+           loading="lazy">
+
+    </div>
+
+
+
+    <!-- Content Wrapper -->
+    <div class="entrepreneur-details">
+
+
+      <span class="role-badge">
+        Founder
+      </span>
+
+
+      <h3>
+        NEL HUB
+      </h3>
+
+
+      <p>
+        Clothing brand focused on modern fashion,
+        quality products, and creative branding.
+        Managing brand growth, marketing, and
+        customer engagement.
+      </p>
+
+
+
+      <div class="tech-stack">
+
+        <span>Clothing</span>
+
+        <span>Branding</span>
+
+        <span>Marketing</span>
+
+      </div>
+
+
+
+      <div class="project-buttons">
+
+        <a href="https://www.facebook.com/profile.php?id=61586426707603"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          <i class="fa-brands fa-facebook"></i>
+
+          Visit Page
+
+        </a>
+
+      </div>
+
+
+    </div>
+
+
+  </div>
+
+
+</section>

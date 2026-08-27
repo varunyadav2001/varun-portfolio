@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1d"/>
+      <stop offset="50%" stop-color="#070a12"/>
+      <stop offset="100%" stop-color="#030509"/>
+    </linearGradient>
+
+    <!-- Cyan/Blue Glowing Gradient -->
+    <linearGradient id="cyanGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f2fe"/>
+      <stop offset="100%" stop-color="#4facfe"/>
+    </linearGradient>
+
+    <!-- Emerald Success Gradient -->
+    <linearGradient id="greenGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+
+    <!-- Card Background Gradient -->
+    <linearGradient id="phoneCardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#151d30"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+
+    <!-- Drop Shadows -->
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.7"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="20" flood-color="#00f2fe" flood-opacity="0.12"/>
+    </filter>
+
+    <filter id="glowEffect" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <style>
+    .brand-title { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 800; fill: #ffffff; font-size: 32px; letter-spacing: 0.5px; }
+    .brand-sub { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 600; fill: #00f2fe; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; }
+    .badge-text { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 700; fill: #ffffff; font-size: 11px; }
+    .card-label { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 600; fill: #94a3b8; font-size: 11px; }
+    .card-val { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 700; fill: #f8fafc; font-size: 14px; }
+    .status-tag { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 800; fill: #10b981; font-size: 11px; }
+    .grid-line { stroke: #1e293b; stroke-width: 1; stroke-dasharray: 4 6; opacity: 0.4; }
+  </style>
+
+  <!-- Background Base -->
+  <rect width="800" height="500" rx="16" fill="url(#bgGrad)"/>
+  <rect width="796" height="496" x="2" y="2" rx="14" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Background Tech Grid Lines -->
+  <line x1="100" y1="0" x2="100" y2="500" class="grid-line" />
+  <line x1="400" y1="0" x2="400" y2="500" class="grid-line" />
+  <line x1="700" y1="0" x2="700" y2="500" class="grid-line" />
+  <line x1="0" y1="120" x2="800" y2="120" class="grid-line" />
+  <line x1="0" y1="380" x2="800" y2="380" class="grid-line" />
+
+  <!-- Ambient Light Halos -->
+  <circle cx="160" cy="140" r="120" fill="#00f2fe" opacity="0.06" filter="url(#glowEffect)"/>
+  <circle cx="620" cy="260" r="160" fill="#4facfe" opacity="0.07" filter="url(#glowEffect)"/>
+
+  <!-- ================= LEFT: BRANDING & HIGHLIGHTS ================= -->
+  <g transform="translate(60, 75)">
+    <!-- Tech Category Tag -->
+    <rect width="185" height="28" rx="14" fill="#0f2438" stroke="#00f2fe" stroke-width="1" stroke-opacity="0.4"/>
+    <circle cx="14" cy="14" r="4" fill="#00f2fe"/>
+    <text x="26" y="18" class="brand-sub">AI &amp; BIOMETRICS</text>
+
+    <!-- Main Title -->
+    <text x="0" y="70" class="brand-title">FaceTrack</text>
+    <text x="160" y="70" class="brand-title" fill="url(#cyanGlow)">.io</text>
+
+    <text x="0" y="100" font-family="'Segoe UI', sans-serif" font-size="14" fill="#94a3b8" font-weight="500">
+      Smart Biometric &amp; Geofenced Ecosystem
+    </text>
+
+    <!-- Feature Pill Badges -->
+    <g transform="translate(0, 140)">
+      <!-- Badge 1: Geofence -->
+      <g transform="translate(0, 0)">
+        <rect width="150" height="34" rx="8" fill="#131d2e" stroke="#334155" stroke-width="1"/>
+        <circle cx="18" cy="17" r="7" fill="#0284c7" opacity="0.3"/>
+        <circle cx="18" cy="17" r="3.5" fill="#38bdf8"/>
+        <text x="34" y="21" class="badge-text">200m Geofencing</text>
+      </g>
+
+      <!-- Badge 2: Anti-Spoof -->
+      <g transform="translate(160, 0)">
+        <rect width="140" height="34" rx="8" fill="#131d2e" stroke="#334155" stroke-width="1"/>
+        <circle cx="18" cy="17" r="7" fill="#10b981" opacity="0.3"/>
+        <circle cx="18" cy="17" r="3.5" fill="#10b981"/>
+        <text x="34" y="21" class="badge-text">Anti-Spoof Liveness</text>
+      </g>
+
+      <!-- Badge 3: Dynamic QR -->
+      <g transform="translate(0, 44)">
+        <rect width="130" height="34" rx="8" fill="#131d2e" stroke="#334155" stroke-width="1"/>
+        <circle cx="18" cy="17" r="7" fill="#a855f7" opacity="0.3"/>
+        <circle cx="18" cy="17" r="3.5" fill="#c084fc"/>
+        <text x="34" y="21" class="badge-text">Dynamic QR Sync</text>
+      </g>
+
+      <!-- Badge 4: Role-Based Routing -->
+      <g transform="translate(140, 44)">
+        <rect width="160" height="34" rx="8" fill="#131d2e" stroke="#334155" stroke-width="1"/>
+        <circle cx="18" cy="17" r="7" fill="#f59e0b" opacity="0.3"/>
+        <circle cx="18" cy="17" r="3.5" fill="#fbbf24"/>
+        <text x="34" y="21" class="badge-text">Student / Staff / Admin</text>
+      </g>
+    </g>
+
+    <!-- Bottom Tech Stack Indicator -->
+    <g transform="translate(0, 260)">
+      <text x="0" y="0" font-family="'Segoe UI', sans-serif" font-size="11" fill="#64748b" font-weight="600" letter-spacing="1.5">POWERED BY</text>
+      <text x="0" y="20" font-family="'Segoe UI', sans-serif" font-size="13" fill="#cbd5e1" font-weight="700">Native Android • Java • Firebase • ML Kit</text>
+    </g>
+  </g>
+
+  <!-- ================= RIGHT: MODERN PHONE APP MOCKUP ================= -->
+  <g transform="translate(480, 50)" filter="url(#cardShadow)">
+    <!-- Phone Chassis Frame -->
+    <rect width="250" height="400" rx="34" fill="#0c1017" stroke="#334155" stroke-width="3"/>
+    
+    <!-- Phone Screen Background -->
+    <rect x="7" y="7" width="236" height="386" rx="28" fill="url(#phoneCardGrad)"/>
+
+    <!-- Dynamic Island / Speaker Notch -->
+    <rect x="85" y="16" width="80" height="14" rx="7" fill="#000000"/>
+    <circle cx="150" cy="23" r="3" fill="#1e293b"/>
+
+    <!-- Mockup Header -->
+    <g transform="translate(24, 48)">
+      <text x="0" y="12" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94a3b8" font-weight="600">Daily Attendance</text>
+      <text x="0" y="28" font-family="'Segoe UI', sans-serif" font-size="15" fill="#ffffff" font-weight="800">Varun Yadav</text>
+      <circle cx="190" cy="18" r="14" fill="#1e293b" stroke="#00f2fe" stroke-width="1.5"/>
+      <path d="M185 24 C185 20, 195 20, 195 24" stroke="#00f2fe" stroke-width="1.5" fill="none"/>
+      <circle cx="190" cy="16" r="4" fill="#00f2fe"/>
+    </g>
+
+    <!-- Facial Recognition Biometric Scanner Box -->
+    <g transform="translate(24, 95)">
+      <rect width="202" height="135" rx="14" fill="#090e18" stroke="#1e293b" stroke-width="1.5"/>
+      
+      <!-- Scan Reticle Corners -->
+      <path d="M 18 28 L 18 16 L 30 16" stroke="#00f2fe" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <path d="M 184 28 L 184 16 L 172 16" stroke="#00f2fe" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <path d="M 18 107 L 18 119 L 30 119" stroke="#00f2fe" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <path d="M 184 107 L 184 119 L 172 119" stroke="#00f2fe" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+
+      <!-- Biometric Face Outline Silhouette -->
+      <circle cx="101" cy="58" r="24" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <path d="M 85 96 C 85 78, 117 78, 117 96" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+      <!-- Laser Scan Horizon Line -->
+      <line x1="24" y1="68" x2="178" y2="68" stroke="#00f2fe" stroke-width="2" filter="url(#glowEffect)"/>
+      <line x1="24" y1="68" x2="178" y2="68" stroke="#ffffff" stroke-width="1"/>
+
+      <!-- Live Match Score Badge -->
+      <rect x="56" y="104" width="90" height="20" rx="10" fill="#0f291e" stroke="#10b981" stroke-width="1"/>
+      <text x="66" y="117" class="status-tag">MATCH 99.4%</text>
+    </g>
+
+    <!-- Punch Summary Mini-Card -->
+    <g transform="translate(24, 242)">
+      <rect width="202" height="60" rx="12" fill="#131d2e" stroke="#243248" stroke-width="1"/>
+      
+      <text x="14" y="24" class="card-label">PUNCH IN</text>
+      <text x="14" y="44" class="card-val">09:02 AM</text>
+
+      <line x1="101" y1="12" x2="101" y2="48" stroke="#1e293b" stroke-width="1"/>
+
+      <text x="115" y="24" class="card-label">GEOFENCE</text>
+      <text x="115" y="44" class="card-val" fill="#10b981">In Radius</text>
+    </g>
+
+    <!-- Swipe Card Button Indicator -->
+    <g transform="translate(24, 314)">
+      <rect width="202" height="46" rx="23" fill="url(#cyanGlow)"/>
+      <text x="70" y="28" font-family="'Segoe UI', sans-serif" font-size="13" fill="#04111d" font-weight="800" letter-spacing="0.5">SWIPE TO PUNCH</text>
+      <circle cx="28" cy="23" r="16" fill="#ffffff"/>
+      <path d="M 25 18 L 31 23 L 25 28" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+  </g>
+</svg>
